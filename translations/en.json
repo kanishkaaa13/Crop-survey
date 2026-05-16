@@ -1,0 +1,9 @@
+{
+  "title": "🌾 GeoCrop-Survey",
+  "gee_connected": "GEE Connected",
+  "menu": "Menu",
+  "farmer_dashboard": "Farmer Dashboard",
+  "map_studio": "Map Studio",
+  "dashboard_subtitle": "Get instant crop health predictions for your farm",
+  "offline_note": "Last 3 predictions saved locally"
+}

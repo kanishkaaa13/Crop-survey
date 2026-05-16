@@ -1,0 +1,32 @@
+{
+  "Sugarcane": {
+    "water": "Water in 2 days (Every 5-7 days)",
+    "fertilizer": "Urea 80kg/acre at vegetative stage",
+    "pest": "Watch for stem borer and aphids",
+    "harvest_days": 300
+  },
+  "Cotton": {
+    "water": "Water in 2 days (Every 8-10 days)",
+    "fertilizer": "DAP 40kg/acre",
+    "pest": "Watch for bollworm and aphids",
+    "harvest_days": 180
+  },
+  "Wheat": {
+    "water": "Water in 3 days",
+    "fertilizer": "Urea 60kg/acre",
+    "pest": "Watch for rust",
+    "harvest_days": 140
+  },
+  "Rice": {
+    "water": "Water daily in early stage",
+    "fertilizer": "DAP 50kg/acre",
+    "pest": "Watch for stem borer",
+    "harvest_days": 120
+  },
+  "Jowar": {
+    "water": "Water every 7 days",
+    "fertilizer": "Urea 40kg/acre",
+    "pest": "Watch for shoot fly",
+    "harvest_days": 110
+  }
+}

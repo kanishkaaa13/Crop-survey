@@ -1,0 +1,34 @@
+{
+  "19.9975,74.7381": {
+    "crop": "Sugarcane",
+    "crop_mr": "ऊस",
+    "crop_hi": "गन्ना",
+    "health_pct": 72,
+    "health_label": "Good",
+    "health_label_mr": "चांगले",
+    "health_label_hi": "अच्छा",
+    "recommendation": "Water your field in 2 days.",
+    "recommendation_mr": "२ दिवसांत शेताला पाणी द्या.",
+    "recommendation_hi": "2 दिन में खेत को पानी दें।",
+    "fertilizer": "Nitrogen — 20 kg/acre",
+    "fertilizer_mr": "नायट्रोजन — २० किलो/एकर",
+    "next_rain": "10 Apr 2026",
+    "icon": "🍬"
+  },
+  "18.5204,73.8567": {
+    "crop": "Wheat",
+    "crop_mr": "गहू",
+    "crop_hi": "गेहूं",
+    "health_pct": 85,
+    "health_label": "Excellent",
+    "health_label_mr": "उत्कृष्ट",
+    "health_label_hi": "उत्कृष्ट",
+    "recommendation": "No action needed. Monitor weekly.",
+    "recommendation_mr": "कोणतीही कारवाई आवश्यक नाही. साप्ताहिक निरीक्षण करा.",
+    "recommendation_hi": "कोई कार्रवाई की आवश्यकता नहीं। साप्ताहिक निगरानी करें।",
+    "fertilizer": "None required this week",
+    "fertilizer_mr": "या आठवड्यात खत नाही",
+    "next_rain": "08 Apr 2026",
+    "icon": "🌾"
+  }
+}
