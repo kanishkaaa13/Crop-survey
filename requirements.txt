@@ -12,7 +12,13 @@ tensorflow
 fastapi
 uvicorn[standard]
 pydantic
-
+sqlalchemy[asyncio]
+asyncpg
+alembic
+pyjwt
+passlib[bcrypt]
+redis
+pydantic-settings
 
 streamlit>=1.32.0
 anthropic>=0.25.0

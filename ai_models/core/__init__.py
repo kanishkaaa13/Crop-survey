@@ -1,0 +1,19 @@
+from ai_models.core.paths import (
+    ARTIFACTS_ROOT,
+    DATASETS_PROCESSED_ROOT,
+    DATASETS_RAW_ROOT,
+    EXPORTS_ROOT,
+    REPO_ROOT,
+    UPLOADS_ROOT,
+    WEIGHTS_ROOT,
+)
+
+__all__ = [
+    "REPO_ROOT",
+    "UPLOADS_ROOT",
+    "EXPORTS_ROOT",
+    "DATASETS_RAW_ROOT",
+    "DATASETS_PROCESSED_ROOT",
+    "WEIGHTS_ROOT",
+    "ARTIFACTS_ROOT",
+]

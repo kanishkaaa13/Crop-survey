@@ -2,12 +2,21 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 import base64
 import io
+from pathlib import Path
+import sys
 from PIL import Image
 import json
 from src.model_utils import predict_from_photo, train_model
 import threading
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / "backend"))
+
+from routers.auth import router as auth_router
+from routers.analysis import router as analysis_router
+
 app = FastAPI(title="GeoCrop ML Backend", description="Backend for crop identification and retraining")
+app.include_router(auth_router, prefix="/auth")
+app.include_router(analysis_router, prefix="/analysis")
 
 class PredictRequest(BaseModel):
     image_base64: str

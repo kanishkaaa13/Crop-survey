@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 110 32% 98%;
+  --foreground: 150 20% 14%;
+  --card: 0 0% 100%;
+  --card-foreground: 150 20% 14%;
+  --primary: 137 55% 34%;
+  --primary-foreground: 0 0% 100%;
+  --muted: 120 20% 94%;
+  --muted-foreground: 150 14% 35%;
+  --border: 140 20% 84%;
+  --input: 140 20% 84%;
+  --ring: 137 55% 34%;
+}
+
+.dark {
+  --background: 147 22% 10%;
+  --foreground: 115 20% 96%;
+  --card: 147 18% 14%;
+  --card-foreground: 115 20% 96%;
+  --primary: 130 45% 58%;
+  --primary-foreground: 150 24% 10%;
+  --muted: 147 14% 18%;
+  --muted-foreground: 115 10% 74%;
+  --border: 147 12% 26%;
+  --input: 147 12% 26%;
+  --ring: 130 45% 58%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(34, 197, 94, 0.16), transparent 22%),
+    radial-gradient(circle at 80% 0%, rgba(14, 165, 233, 0.14), transparent 18%),
+    linear-gradient(180deg, rgba(247, 252, 246, 1) 0%, rgba(236, 247, 236, 1) 100%);
+}
+
+.dark body {
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(34, 197, 94, 0.18), transparent 22%),
+    radial-gradient(circle at 80% 0%, rgba(14, 165, 233, 0.12), transparent 18%),
+    linear-gradient(180deg, rgba(13, 25, 18, 1) 0%, rgba(10, 18, 15, 1) 100%);
+}
